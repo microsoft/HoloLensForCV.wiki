@@ -22,6 +22,6 @@ Then, select "Tools", "NuGet Package Manager", "Manage NuGet Packages for Soluti
 
 One of the sample demonstrates how to use HoloLensForCV from a C# application. On some machines, we have observed that the required .NET package (Microsoft.NETCore.UniversalWindowsPlatform) is not present.
 
-To install Microsoft.NETCore.UniversalWindowsPlatform, run the following command in the Package Manager Console:
+To install Microsoft.NETCore.UniversalWindowsPlatform,  select "Tools", "NuGet Package Manager", "Package Manager Console" in Visual Studio menu and run the following command in the Package Manager Console:
 
-Install-Package Microsoft.NETCore.UniversalWindowsPlatform 
+`Install-Package Microsoft.NETCore.UniversalWindowsPlatform`
