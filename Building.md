@@ -6,7 +6,7 @@ In the Visual Studio Installer, make sure to select the "Universal Windows Platf
 
 There is no separate SDK for Windows Mixed Reality development. There are however additional tools -- like the HoloLens Emulator -- that are available for download from [here](https://developer.microsoft.com/en-us/windows/mixed-reality/install_the_tools).
 
-# Dealing with build errors
+# Troubleshooting
 
 We have seen a few build errors pop up on fresh machines. Here's a few things to check.
 
